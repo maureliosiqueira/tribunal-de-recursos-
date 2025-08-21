@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta charset="UTF-8">
+    <title>Tribunal de Recursos – Recorra como um Técnico | Marco A. Siqueira</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 30px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #ffd700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: #ccc;
+            margin: 10px 0 0;
+        }
+
+        .destaque {
+            background: rgba(255, 215, 0, 0.2);
+            border-left: 5px solid #ffd700;
+            padding: 15px;
+            margin: 25px 0;
+            border-radius: 0 10px 10px 0;
+            font-size: 0.98em;
+            text-align: center;
+        }
+
+        .caso {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .banca {
+            font-size: 0.9em;
+            color: #ffd700;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .enunciado {
+            font-weight: 600;
+            margin: 10px 0 15px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+        }
+
+        .gabarito-oficial {
+            background: rgba(255, 0, 0, 0.2);
+            border-left: 4px solid #f44336;
+            padding: 12px;
+            margin: 15px 0;
+            font-weight: bold;
+            color: #ff8a80;
+        }
+
+        .desafio {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            border: 1px dashed #ffd700;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            resize: vertical;
+            height: 120px;
+            margin-bottom: 10px;
+            font-family: inherit;
+        }
+
+        textarea::placeholder {
+            color: #ccc;
+        }
+
+        .btn {
+            background: #ffd700;
+            color: #1e3c72;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1em;
+            margin: 5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: #ffed47;
+            transform: translateY(-2px);
+        }
+
+        .fundamento {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(79, 195, 247, 0.2);
+            border-left: 4px solid #4fc3f7;
+            border-radius: 0 8px 8px 0;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            color: #ccc;
+            font-size: 0.9em;
+        }
+
+        .footer a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚖️ Tribunal de Recursos</h1>
+            <p class="subtitle">Você não só responde. Você **recurso**. Aprenda a contestar questões da CESPE com fundamentos técnicos reais.</p>
+        </header>
+
+        <div class="destaque">
+            <strong>Atenção:</strong> Este não é um simulado comum. Aqui você vai <strong>pensar como um corretor</strong>, <strong>escrever como um técnico</strong> e <strong>aprender como um especialista</strong>.
+        </div>
+
+        <!-- Caso 1 -->
+        <div class="caso">
+            <p class="banca">CESPE – TCU – 2023</p>
+            <p class="enunciado">O modo kernel do sistema operacional permite acesso direto ao hardware.</p>
+            <p class="gabarito-oficial">GABARITO OFICIAL: Certo</p>
+
+            <div class="desafio">
+                <p><strong>📌 Seu Desafio:</strong></p>
+                <p>Você concorda com o gabarito? Se sim, por quê? Se não, <strong>escreva o fundamento técnico para recurso</strong>, como se fosse enviar à banca.</p>
+                <textarea placeholder="Ex: 'O gabarito deve ser reformado porque...'"></textarea>
+                <button class="btn" onclick="mostrarFundamento(1)">🔍 Ver Fundamento Técnico</button>
+            </div>
+
+            <div id="fundamento1" class="fundamento">
+                <strong>Fundamento:</strong> O gabarito está correto. O modo kernel tem privilégios máximos e pode acessar diretamente dispositivos de hardware. Em contraste, o modo usuário precisa de chamadas ao sistema (system calls) para solicitar operações de E/S. Esse conceito é fundamental para garantir a estabilidade e segurança do sistema operacional. (Fonte: Tanenbaum – Sistemas Operacionais Modernos)
+            </div>
+        </div>
+
+        <!-- Caso 2 -->
+        <div class="caso">
+            <p class="banca">CESPE – TRE-SP – 2023</p>
+            <p class="enunciado">O uso de criptografia simétrica elimina a necessidade de um canal seguro para troca de chaves.</p>
+            <p class="gabarito-oficial">GABARITO OFICIAL: Errado</p>
+
+            <div class="desafio">
+                <p><strong>📌 Seu Desafio:</strong></p>
+                <p>Você concorda? Se não, <strong>escreva o fundamento técnico</strong> para contestar ou validar o gabarito.</p>
+                <textarea placeholder="Ex: 'Concordo, porque...'"></textarea>
+                <button class="btn" onclick="mostrarFundamento(2)">🔍 Ver Fundamento Técnico</button>
+            </div>
+
+            <div id="fundamento2" class="fundamento">
+                <strong>Fundamento:</strong> O gabarito está correto. A criptografia simétrica exige que ambas as partes compartilhem a mesma chave. Se não houver um canal seguro para essa troca inicial, a chave pode ser interceptada, comprometendo toda a comunicação. Por isso, soluções como Diffie-Hellman ou o uso de criptografia assimétrica (ex: TLS) são necessárias para estabelecer a chave simétrica com segurança.
+            </div>
+        </div>
+
+        <!-- Caso 3 -->
+        <div class="caso">
+            <p class="banca">CESPE – INSS – 2022</p>
+            <p class="enunciado">O sistema de arquivos NTFS é exclusivo de sistemas Linux.</p>
+            <p class="gabarito-oficial">GABARITO OFICIAL: Errado</p>
+
+            <div class="desafio">
+                <p><strong>📌 Seu Desafio:</strong></p>
+                <p>Justifique tecnicamente por que o gabarito está correto.</p>
+                <textarea placeholder="Ex: 'O NTFS é um sistema...'"></textarea>
+                <button class="btn" onclick="mostrarFundamento(3)">🔍 Ver Fundamento Técnico</button>
+            </div>
+
+            <div id="fundamento3" class="fundamento">
+                <strong>Fundamento:</strong> O gabarito está correto. NTFS (New Technology File System) é o sistema de arquivos padrão do Windows. Linux utiliza sistemas como ext4, XFS ou Btrfs. Confundir sistemas de arquivos é uma armadilha comum. O NTFS pode ser lido/escrito em Linux com drivers, mas não é nativo nem exclusivo.
+            </div>
+        </div>
+
+        <!-- Caso 4 -->
+        <div class="caso">
+            <p class="banca">CESPE – MPU – 2022</p>
+            <p class="enunciado">O ESB (Enterprise Service Bus) elimina a necessidade de comunicação direta entre serviços.</p>
+            <p class="gabarito-oficial">GABARITO OFICIAL: Certo</p>
+
+            <div class="desafio">
+                <p><strong>📌 Seu Desafio:</strong></p>
+                <p>Explique como o ESB atua como intermediário e por que isso é relevante em arquiteturas SOA.</p>
+                <textarea placeholder="Ex: 'O ESB atua como um barramento central...'"></textarea>
+                <button class="btn" onclick="mostrarFundamento(4)">🔍 Ver Fundamento Técnico</button>
+            </div>
+
+            <div id="fundamento4" class="fundamento">
+                <strong>Fundamento:</strong> O gabarito está correto. O ESB atua como um barramento central que gerencia a comunicação entre serviços em arquiteturas SOA. Ele elimina a necessidade de integração ponto a ponto, promovendo desacoplamento, roteamento, transformação de mensagens e logging. É amplamente usado em órgãos com sistemas legados interconectados.
+            </div>
+        </div>
+
+        <!-- Caso 5 -->
+        <div class="caso">
+            <p class="banca">CESPE – TST – 2023</p>
+            <p class="enunciado">A responsabilidade pela segurança em nuvem é 100% do provedor.</p>
+            <p class="gabarito-oficial">GABARITO OFICIAL: Errado</p>
+
+            <div class="desafio">
+                <p><strong>📌 Seu Desafio:</strong></p>
+                <p>Explique o modelo de responsabilidade compartilhada em nuvem (shared responsibility model).</p>
+                <textarea placeholder="Ex: 'A segurança em nuvem é compartilhada...'"></textarea>
+                <button class="btn" onclick="mostrarFundamento(5)">🔍 Ver Fundamento Técnico</button>
+            </div>
+
+            <div id="fundamento5" class="fundamento">
+                <strong>Fundamento:</strong> O gabarito está correto. A segurança é compartilhada: o provedor (AWS, Azure, GCP) é responsável pela infraestrutura (física, rede, virtualização), enquanto o cliente é responsável pela segurança dentro da nuvem (configuração de firewalls, acesso, dados, aplicações). Ignorar isso é um erro grave em TI governamental.
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2025 | Marco Aurélio Siqueira | 
+            <a href="../../index.html">↩️ Voltar ao Menu</a> | 
+            <a href="https://www.youtube.com/channel/UCFLK2Bw4KIDwiKd9pN_tI7Q" target="_blank">YouTube</a>
+        </div>
+    </div>
+
+    <script>
+        function mostrarFundamento(id) {
+            const elemento = document.getElementById(`fundamento${id}`);
+            elemento.style.display = 'block';
+            window.scrollTo(0, elemento.offsetTop - 100);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.fundamento').forEach(el => {
+                el.style.display = 'none';
+            });
+        });
+
+        window.onpageshow = function(event) {
+            if (event.persisted) {
+                window.location.reload();
+            }
+        };
+    </script>
+</body>
+</html>
